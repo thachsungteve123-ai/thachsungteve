@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://api.luasentry.com/api/scripts/loader/e664cb071c95381797367d7444a7b.lua"))()
+loadstring(game:HttpGet("https://api.luasentry.com/api/scripts/loader/e664c71c95381797367d7444a7b.lua"))()
